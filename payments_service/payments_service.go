@@ -65,7 +65,6 @@ func main() {
 
 		log.Println("[payments] processing order:", order.OrderID, "item:", order.Item)
 
-		// simulate processing
 		time.Sleep(300 * time.Millisecond)
 
 		payment := Payment{OrderID: order.OrderID, Status: "paid"}

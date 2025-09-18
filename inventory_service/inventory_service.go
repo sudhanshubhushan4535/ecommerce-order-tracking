@@ -65,7 +65,6 @@ func main() {
 
 		log.Println("[inventory] received payment:", payment.OrderID, "status:", payment.Status)
 
-		// simulate check & reserve
 		time.Sleep(200 * time.Millisecond)
 		status := "item_reserved"
 		if payment.Status != "paid" {

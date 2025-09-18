@@ -48,7 +48,6 @@ func main() {
 			log.Println("[notification] invalid payload:", err)
 			continue
 		}
-		// In real app you'd call an email/SMS service; here we just log
 		log.Printf("[notification] 📩 Order %d -> %s\n", ev.OrderID, ev.Status)
 	}
 }
